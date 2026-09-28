@@ -90,7 +90,7 @@ Une classification de rareté de carte ou un type de données de carte spécifiq
 
 ### Saison
 
-Un regroupement organisationnel représentant les vagues de lancement ou les collections saisonnières (par exemple, `S01`, `S02`, `S03`, `S04`, `S05` et `HS` pour haute saison/spécial).
+Un regroupement organisationnel représentant les vagues de lancement ou les collections saisonnières (par exemple, `S01`, `S02`, `S03`, `S04`, `S05` et `HS` pour Hors-Saison).
 
 * **Mise en œuvre** : mappé directement à partir des types de packs de collecte via `WankulInventory.ConvertPackTypeToSeason()` [inventory/WankulInventory.cs L30-L51](https://github.com/Drakilis-57/WankulCrazy/blob/57b1f5ed/inventory/WankulInventory.cs#L30-L51) et indexé pour une récupération rapide via `WankulCardsData.GetCardsBySeasonFast()` [cards/WankulCardsData.cs L62-L76](https://github.com/Drakilis-57/WankulCrazy/blob/57b1f5ed/cards/WankulCardsData.cs#L62-L76).
 
