@@ -33,23 +33,23 @@ Le mécanisme d'interception fourni par la bibliothèque `HarmonyLib` pour modif
 
 Un modèle d'optimisation des performances implémenté dans des chargeurs asynchrones et des pipelines de rendu d'interface utilisateur (tels que `WankulLoadingScreen`) pour répartir les tâches lourdes de chargement d'actifs sur plusieurs images, évitant ainsi le bégaiement du jeu et les blocages du thread principal.
 
-> **Diagramme 1 : Exécution du framework et flux de correctifs**
-flowchart TD
-    subgraph subGraph0 ["Hôte BepInEx"]
-        A["Plugin.Awake"]
-        B["Instance Harmony"]
-        A --> B
-    end
-
-    subgraph subGraph1 ["Patch Registry"]
-        C["Méthode de jeu originale"]
-        D["Préfixe Harmony"]
-        E["Harmony Postfix"]
-        C --> D
-        C --> E
-    end
-
-    B --> C
+>flowchart TD
+>   subgraph subGraph0 ["Hôte BepInEx"]
+>        A["Plugin.Awake"]
+>        B["Instance Harmony"]
+>        A --> B
+>    end
+>
+>    subgraph subGraph1 ["Patch Registry"]
+>        C["Méthode de jeu originale"]
+>        D["Préfixe Harmony"]
+>        E["Harmony Postfix"]
+>        C --> D
+>        C --> E
+>   end
+>
+>    B --> C
+>
 > Sources : [Plugin.cs L36-L71](https://github.com/Drakilis-57/WankulCrazy/blob/57b1f5ed/Plugin.cs#L36-L71)
 
 ---
