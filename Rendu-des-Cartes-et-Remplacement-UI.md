@@ -18,7 +18,7 @@ Cette page détaille la mise en œuvre technique des remplacements de rendu de c
 
 ---
 
-## 1. Remplacement visuel de CardUI (ReplaceingCards)
+## 1. Remplacement visuel de CardUI (ReplacingCards)
 
 Le cœur de la substitution visuelle des cartes est géré par `ReplacingCards`, qui intercepte l'exécution de `CardUI.SetCardUI` via un correctif de préfixe (`SetCardUIPrefix`) [patch/ReplacingCards.cs L16-L78](https://github.com/Drakilis-57/WankulCrazy/blob/57b1f5ed/patch/ReplacingCards.cs#L16-L78)
 
